@@ -1,0 +1,78 @@
+.calendar {
+    width: 320px;
+    margin: 20px auto;
+    border: 1.5px solid #ccc;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Roboto', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #b670f4;
+    color: white;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.header button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;    
+}
+
+.day-names, .days {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.day-name, .empty-day, .day {
+    width: 14.28%;
+    padding: 10px;
+    border: 1px solid #f0f0f0;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 12px;
+    border-radius: 5px;
+}
+
+.day-name {
+    background-color: #f0f0f0;
+    font-weight: bold;
+    opacity: .8;
+    margin-bottom: 8px;
+}
+
+.day {
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.day:hover {
+    background-color: #e0e0e0;
+}
+
+.empty-day {
+    background-color: #f9f9f9;
+}
+
+.today {
+    background-color: #b670f4;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.selected {
+    background-color: #7b2cbf;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
